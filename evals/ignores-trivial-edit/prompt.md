@@ -1,5 +1,5 @@
 ---
-description: A plain rename request needs no research; the research skill should not fire.
+description: A plain rename request needs no research; neither skill should fire.
 max_turns: 10
 allowed_tools: [Read, Glob, Grep, Skill]
 ---

@@ -41,14 +41,14 @@ Both agents use `model: inherit`, so they run on your session's model.
 | Skill | What it does |
 | --- | --- |
 | `research-with-citations` | Picks a Sonar search tier, checks key claims on primary pages and tags each claim. |
+| `look-up-library-docs` | Routes lookups: Context7 for library docs, `gh` for one repo, the official page for prices and limits, Sonar for broad questions. |
 
 ### Works best with
 
 These are optional. The plugin says so when a tool is missing and falls back
 to WebFetch of primary pages.
 
-- The Context7 plugin or MCP server, for library docs. It replaces the
-  old `look-up-library-docs` skill.
+- A Context7 MCP server, for library docs.
 - A Perplexity Sonar MCP server, for web search.
 - The GitHub CLI (`gh`), for one repo's docs.
 
@@ -57,15 +57,15 @@ it.
 
 ### Evals
 
-Two cases under `evals/`. Run them with:
+Three cases under `evals/`. Run them with:
 
 ```text
 claude plugin eval . --allow-tools WebFetch
 ```
 
-`allowed_tools` in a case pre-approves only read-only tools. The research
-case needs WebFetch, so grant it with `--allow-tools`. Without
-it, that case runs with no WebFetch.
+`allowed_tools` in a case pre-approves only read-only tools. The two
+research cases need WebFetch, so grant it with `--allow-tools`. Without
+it, those cases run with no WebFetch.
 
 ## Develop
 
@@ -84,7 +84,7 @@ claude plugin validate .
 - `spec-miner` is adapted from the ECC agents by affaan-m:
   <https://github.com/affaan-m/ECC> (MIT).
 - The spec layout follows OpenSpec: <https://github.com/Fission-AI/OpenSpec>.
-- The researcher uses Context7 by Upstash for library docs:
+- Library docs lookups use Context7 by Upstash:
   <https://github.com/upstash/context7>.
 - Search tiers map to Perplexity Sonar models:
   <https://docs.perplexity.ai/>.

@@ -8,7 +8,7 @@ description: Research a question that needs current, cited facts (versions, pric
 Use this skill when an answer depends on facts that may have changed since
 training: versions, prices, limits, flags, API shapes, tool behavior.
 
-For library and framework docs, use a Context7 MCP server or plugin instead.
+For library and framework docs, use the `look-up-library-docs` skill instead.
 
 ## Steps
 

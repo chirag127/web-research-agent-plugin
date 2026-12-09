@@ -2,12 +2,16 @@
 
 All notable changes to ak-web-research are listed here.
 
-## 0.3.0 - 2026-12-09
+## 0.4.0 - 2026-12-09
 
-- Remove the `look-up-library-docs` skill, its `look-up-docs-before-code`
-  eval and its test entry. The Context7 plugin does the same job.
-- `research-with-citations` now points library docs lookups to Context7.
-- The `ignores-trivial-edit` eval checks only `research-with-citations`.
+- Bring back the `look-up-library-docs` skill (user decision).
+- Ship the Context7 MCP server in this plugin (`.mcp.json`), so the
+  separate Context7 plugin is no longer needed. No `alwaysLoad`.
+- Checked alternatives (GitMCP, DeepWiki, Docfork, Ref, Nia, mcpdoc, Grounded
+  Docs): Context7 stays the best turnkey version-aware docs lookup.
+
+## Unreleased
+
 - `researcher` also denies `Monitor`, `EnterWorktree`, `ExitWorktree` and
   `REPL`. Background subagents keep these, and `Monitor` runs shell
   commands. A test checks the full deny list.

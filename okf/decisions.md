@@ -10,20 +10,11 @@ generated: { by: claude-code, at: 2026-12-09 }
 
 ## 2026-12-09: names say the goal
 
-- Decision: the plugin is `ak-web-research`. The skill is
-  `research-with-citations`.
+- Decision: the plugin is `ak-web-research`. The skills are
+  `research-with-citations` and `look-up-library-docs`.
 - Why: plugin and skill names must say their goal. Skill names start with a
   verb.
 - Cost if wrong: users of 0.1.0 reinstall under the new name.
-
-## 2026-12-09: remove look-up-library-docs
-
-- Decision: the `look-up-library-docs` skill, its eval and its test entry
-  are removed in 0.3.0.
-- Why: the Context7 plugin does the same job. Two skills for one job
-  compete to fire.
-- Cost if wrong: users without Context7 lose the routing table. The
-  researcher agent still routes library docs to Context7, `gh` or WebFetch.
 
 ## 2026-12-09: researcher has no `tools` list
 

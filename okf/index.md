@@ -11,9 +11,9 @@ license: MIT
 
 - [Decisions](decisions.md): why the researcher has no `tools` list and
   which tools it denies, why search tools are matched by role, why
-  WebSearch is never assumed, why the plugin and skills were renamed, why the docs lookup skill was
-  removed, why
+  WebSearch is never assumed, why the plugin and skills were renamed, why
   `dist/` comes later, and when the privacy denylist must be set.
 - Components: `agents/researcher.md`, `agents/spec-miner.md`,
-  `skills/research-with-citations/`.
+  `skills/research-with-citations/`,
+  `skills/look-up-library-docs/`.
 - Checks: see `AGENTS.md` for build, test and lint commands.
