@@ -1,0 +1,23 @@
+{
+  "name": "web-research-agent-plugin",
+  "version": "0.2.0",
+  "description": "ak-web-research: cited web research for coding agents. Background researcher, spec miner, Sonar search tiers and library docs lookup.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "node --test --test-timeout=60000 tests/*.test.ts",
+    "validate": "claude plugin validate ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2"
+  }
+}

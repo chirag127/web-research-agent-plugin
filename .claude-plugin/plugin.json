@@ -1,0 +1,11 @@
+{
+  "name": "ak-web-research",
+  "version": "0.2.0",
+  "description": "Cited web research for coding agents: a background researcher, a spec miner, Sonar search tiers with primary-source checks, and library docs lookup (Context7, gh, official pages).",
+  "author": { "name": "chirag127", "url": "https://github.com/chirag127" },
+  "homepage": "https://github.com/chirag127/web-research-agent-plugin",
+  "repository": "https://github.com/chirag127/web-research-agent-plugin",
+  "license": "MIT",
+  "keywords": ["research", "citations", "sonar", "context7", "library-docs", "spec-mining", "openspec"],
+  "engines": { "claude-code": ">=2.1.331" }
+}
