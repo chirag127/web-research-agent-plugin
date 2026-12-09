@@ -1,7 +1,7 @@
 {
   "name": "web-research-agent-plugin",
-  "version": "0.2.0",
-  "description": "ak-web-research: cited web research for coding agents. Background researcher, spec miner, Sonar search tiers and library docs lookup.",
+  "version": "0.3.0",
+  "description": "ak-web-research: cited web research for coding agents. Background researcher, spec miner and Sonar search tiers.",
   "type": "module",
   "license": "MIT",
   "private": true,

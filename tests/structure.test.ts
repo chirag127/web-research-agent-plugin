@@ -56,7 +56,7 @@ test('plugin.json version matches package.json and CHANGELOG', () => {
 const skills = dirs('skills');
 
 test('expected skills exist', () => {
-  assert.deepEqual(skills.sort(), ['look-up-library-docs', 'research-with-citations']);
+  assert.deepEqual(skills.sort(), ['research-with-citations']);
 });
 
 for (const skill of skills) {

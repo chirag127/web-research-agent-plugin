@@ -2,8 +2,12 @@
 
 All notable changes to ak-web-research are listed here.
 
-## Unreleased
+## 0.3.0 - 2026-12-09
 
+- Remove the `look-up-library-docs` skill, its `look-up-docs-before-code`
+  eval and its test entry. The Context7 plugin does the same job.
+- `research-with-citations` now points library docs lookups to Context7.
+- The `ignores-trivial-edit` eval checks only `research-with-citations`.
 - `researcher` also denies `Monitor`, `EnterWorktree`, `ExitWorktree` and
   `REPL`. Background subagents keep these, and `Monitor` runs shell
   commands. A test checks the full deny list.

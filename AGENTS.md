@@ -1,6 +1,6 @@
 # AGENTS.md: web-research-agent-plugin (ak-web-research)
 
-A Claude Code plugin with two agents and two skills for cited web research.
+A Claude Code plugin with two agents and one skill for cited web research.
 Read `okf/index.md` for design notes.
 
 ## Layout
@@ -8,8 +8,8 @@ Read `okf/index.md` for design notes.
 - `.claude-plugin/plugin.json`: the manifest.
 - `agents/`: `researcher.md` (background, no write, shell, Monitor or
   worktree tools) and `spec-miner.md`.
-- `skills/`: `research-with-citations/` and `look-up-library-docs/`, each
-  with `references/`.
+- `skills/`: `research-with-citations/` with `references/`. Library docs
+  lookups are left to the Context7 plugin.
 - `evals/`: eval cases for `claude plugin eval`.
 - `tests/`: structure, frontmatter and privacy tests (node:test).
 - `okf/`: OKF v0.3 notes.
@@ -43,9 +43,9 @@ $ npm run lint
 Checked 7 files in 19ms. No fixes applied.
 
 $ npm test
-ℹ pass 24
+ℹ pass 22
 ℹ fail 0
-ℹ skipped 1   (25 pass, 0 skipped when a denylist is present)
+ℹ skipped 1   (23 pass, 0 skipped when a denylist is present)
 
 $ claude plugin validate .
 ✔ Validation passed
