@@ -1,7 +1,8 @@
 # AGENTS.md: web-research-agent-plugin (ak-web-research)
 
 A Claude Code plugin with two agents and two skills for cited web research.
-Read `okf/index.md` for design notes.
+Read [repository knowledge](./okf/index.md), [marketplace rules](../../AGENTS.md),
+and [workspace rules](C:/ws/AGENTS.md).
 
 ## Layout
 

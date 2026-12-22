@@ -1,9 +1,9 @@
 ---
-type: Decision
+type: Policy
 title: ak-web-research design decisions
 description: The choices behind the ak-web-research agents and skills, with dates.
 tags: [research, decisions]
-generated: { by: claude-code, at: 2026-12-09 }
+generated: { by: "omp/gemini-4-carbon", at: "2026-12-22T20:00:00Z" }
 ---
 
 # ak-web-research design decisions

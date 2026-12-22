@@ -1,19 +1,15 @@
 ---
 okf_version: "0.3"
-type: Index
-title: ak-web-research plugin knowledge
-description: Durable notes for the ak-web-research plugin, its agents, skills and design decisions.
-tags: [research, plugin, claude-code]
+title: ak-web-research knowledge
+description: Design decisions for cited research agents and skills.
 license: MIT
 ---
 
-# ak-web-research plugin knowledge
+# ak-web-research knowledge
 
-- [Decisions](decisions.md): why the researcher has no `tools` list and
-  which tools it denies, why search tools are matched by role, why
-  WebSearch is never assumed, why the plugin and skills were renamed, why
-  `dist/` comes later, and when the privacy denylist must be set.
-- Components: `agents/researcher.md`, `agents/spec-miner.md`,
-  `skills/research-with-citations/`,
-  `skills/look-up-library-docs/`.
-- Checks: see `AGENTS.md` for build, test and lint commands.
+This leaf bundle owns the plugin's architecture, commands, decisions, and review lessons.
+The [marketplace bundle](../../../okf/index.md) owns shared generation and catalog policy.
+
+- [Decisions](decisions.md): Design decisions for cited research agents and skills.
+- [Repository instructions](../AGENTS.md): commands and implementation boundaries.
+- [README](../README.md): installation and component documentation.
