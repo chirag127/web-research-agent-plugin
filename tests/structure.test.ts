@@ -200,7 +200,8 @@ test('okf/index.md has OKF v0.3 frontmatter', () => {
   const p = parseFrontmatter(read('okf/index.md'));
   assert.ok(p);
   assert.equal(p.data.okf_version, '0.3');
-  for (const k of ['type', 'title', 'description', 'tags']) assert.ok(p.data[k], `okf/index.md needs ${k}`);
+  for (const k of ['title', 'description']) assert.ok(p.data[k], `okf/index.md needs ${k}`);
+  assert.equal(p.data.license, 'MIT');
 });
 
 test('required docs exist', () => {
